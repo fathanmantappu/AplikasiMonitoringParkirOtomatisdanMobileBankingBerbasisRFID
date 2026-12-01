@@ -63,7 +63,7 @@ def _format_timestamp_wib(value: Any) -> str | None:
     return str(value)
 
 
-def catat_log(
+def catat(
     event: str,
     detail: str = "",
     ip_address: str | None = None,
