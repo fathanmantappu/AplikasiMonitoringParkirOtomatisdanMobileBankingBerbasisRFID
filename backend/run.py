@@ -1,14 +1,1 @@
-"""Titik masuk menjalankan server Flask pada host 0.0.0.0 port 5000."""
-
-from __future__ import annotations
-
-from app import create_app
-
-app = create_app()
-
-if __name__ == "__main__":
-    app.run(
-        host="0.0.0.0",
-        port=5000,
-        debug=bool(app.config.get("FLASK_DEBUG", False)),
-    )
+"""Titik masuk Flask"""
